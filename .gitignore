@@ -1,0 +1,29 @@
+# Sensitive Information
+.env
+*.env
+secrets.json
+
+# Local Data and Databases
+agentic_rag_system/vector_db_data/
+agentic_rag_system/data/
+*.log
+test_output.txt
+preproc_test.txt
+
+# Python Environment
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE Settings
+.vscode/
+.idea/
+
+# Tool Specific
+.gemini/
+.agent/
+brain/
