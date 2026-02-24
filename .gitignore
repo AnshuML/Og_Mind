@@ -27,3 +27,4 @@ __pycache__/
 .gemini/
 .agent/
 brain/
+*.zip
